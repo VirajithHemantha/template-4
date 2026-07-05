@@ -172,7 +172,7 @@ export default function App() {
                     </div>
                   )}
                   <h1 className="script text-5xl md:text-7xl text-white drop-shadow-md mb-8">
-                    Ashwan & Shehara
+                    Tariq & Fatima
                   </h1>
                   <button
                     onClick={startExperience}
@@ -190,7 +190,7 @@ export default function App() {
                     className="space-y-6"
                   >
                     <h1 className="script text-5xl md:text-7xl text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)]">
-                      Ashwan & Shehara
+                      Tariq & Fatima
                     </h1>
                     <p className="text-[10px] md:text-xs uppercase tracking-[0.4em] text-white/90 font-medium drop-shadow-md">
                       Welcome to our engagement
@@ -251,7 +251,7 @@ export default function App() {
               Save the date
             </h2>
             <h3 className="serif text-lg md:text-2xl text-[#634e3a] font-bold mb-6 md:mb-10">
-              Sunday 19th July, 2026
+              Sunday 15th August, 2026
             </h3>
 
             <div className="w-full px-2 max-w-[260px] md:max-w-none mx-auto">
@@ -264,14 +264,15 @@ export default function App() {
                 <span className="opacity-0">0</span>
                 <span>1</span><span>2</span><span>3</span><span>4</span>
                 <span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span>
-                <span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span>
+                <span>12</span><span>13</span><span>14</span>
                 
                 <span className="relative flex items-center justify-center text-[#ad8b56] font-bold">
                   <span className="absolute inset-0 m-auto w-5 h-5 md:w-10 md:h-10 rounded-full border-2 border-[#ad8b56] shadow-sm" />
-                  19
+                  15
                 </span>
+                <span>16</span><span>17</span><span>18</span>
                 
-                <span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span>
+                <span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span>
                 <span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span>
               </div>
             </div>
@@ -292,8 +293,8 @@ export default function App() {
 
             <div className="flex flex-col items-center justify-center space-y-0">
               <div className="flex flex-col items-center justify-center space-y-0 -mb-1">
-                <h3 className="script text-4xl md:text-7xl text-zinc-700 drop-shadow-sm leading-none">Ashwan</h3>
-                <p className="text-[8px] md:text-xs uppercase tracking-[0.2em] text-zinc-500 font-medium leading-tight">Son of Salaldeen Sadiyan</p>
+                <h3 className="script text-4xl md:text-7xl text-zinc-700 drop-shadow-sm leading-none">Tariq</h3>
+                <p className="text-[8px] md:text-xs uppercase tracking-[0.2em] text-zinc-500 font-medium leading-tight">Son of Mr. & Mrs. Ahmed</p>
               </div>
 
               <div className="flex items-center justify-center gap-4 py-0 my-0">
@@ -303,8 +304,8 @@ export default function App() {
               </div>
 
               <div className="flex flex-col items-center justify-center space-y-0 -mt-1">
-                <h3 className="script text-4xl md:text-7xl text-zinc-700 drop-shadow-sm leading-none">Shehara</h3>
-                <p className="text-[8px] md:text-xs uppercase tracking-[0.2em] text-zinc-500 font-medium leading-tight">Daughter of Tuan Sherif Omar</p>
+                <h3 className="script text-4xl md:text-7xl text-zinc-700 drop-shadow-sm leading-none">Fatima</h3>
+                <p className="text-[8px] md:text-xs uppercase tracking-[0.2em] text-zinc-500 font-medium leading-tight">Daughter of Mr. & Mrs. Rahman</p>
               </div>
             </div>
 
@@ -328,14 +329,14 @@ export default function App() {
             <div className="space-y-8">
               <div className="space-y-3">
                 <p className="text-[10px] md:text-sm uppercase tracking-[0.4em] text-zinc-400 font-bold">When</p>
-                <h4 className="serif text-3xl md:text-5xl text-zinc-700 font-medium">Sunday, 19 July 2026</h4>
+                <h4 className="serif text-3xl md:text-5xl text-zinc-700 font-medium">Sunday, 15 August 2026</h4>
                 <p className="serif italic text-xl md:text-2xl text-zinc-500">7:00 PM to 11:00 PM</p>
               </div>
 
               <div className="space-y-3 pt-6">
                 <p className="text-[10px] md:text-sm uppercase tracking-[0.4em] text-zinc-400 font-bold">Where</p>
-                <h4 className="serif text-3xl md:text-5xl text-zinc-700 font-medium">The River Edge</h4>
-                <p className="serif italic text-xl md:text-2xl text-zinc-500">Kaduwela</p>
+                <h4 className="serif text-3xl md:text-5xl text-zinc-700 font-medium">Cinnamon Grand Colombo</h4>
+                <p className="serif italic text-xl md:text-2xl text-zinc-500">Colombo, Sri Lanka</p>
               </div>
             </div>
 
@@ -366,7 +367,7 @@ export default function App() {
               <img src="/ChatGPT Image Jun 27, 2026, 02_02_52 AM.png" alt="Decoration" className="w-48 md:w-64 object-contain drop-shadow-sm opacity-90" />
             </div>
 
-            <p className="script text-4xl md:text-5xl text-zinc-600 mt-8">Ashwan &amp; Shehara</p>
+            <p className="script text-4xl md:text-5xl text-zinc-600 mt-8">Tariq &amp; Fatima</p>
           </footer>
         </section>
       </motion.main>
